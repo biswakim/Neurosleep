@@ -57,22 +57,6 @@ To simulate an EEG-based early warning system that predicts loss of alertness be
 - Single EEG channel  
 - Stage 1 used as proxy for drowsiness/microsleep  
 
-## Project Structure
-
-neurosleep/
-├── src/
-│   └── features.py
-├── notebooks/
-│   ├── 01_build_dataset.ipynb
-│   ├── 02_drowsiness_detection.ipynb
-│   └── 03_early_warning_prediction.ipynb
-├── reports/
-│   └── neurosleep_report.md
-├── data/
-│   └── df_all_features.csv   (generated, optional to commit)
-├── README.md
-
-
 ## Why This Project
 This project demonstrates:
 - Signal processing on real physiological data  
